@@ -5,8 +5,11 @@ Kröfulisti, notkunartilvik, útlitshönnun og notendaprófanir ásamt almennri 
 
   
 28.04.2020
+
 29.04.2020
+
 30.04.2020
+
 01.05.2020
 
 Week 2:
