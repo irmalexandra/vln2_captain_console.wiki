@@ -1,1 +1,3 @@
-Here are the diaries of everyone in the project.
+Here are the diaries of everyone in the project:
+
+[Loki](https://github.com/lokialex/VLN2_43/wiki/Daily-Diary---Loki)
