@@ -1,6 +1,8 @@
 Week 1:
+
 27.04.2020
 Kröfulisti, notkunartilvik, útlitshönnun og notendaprófanir ásamt almennri yfirferð á texta.
+
   
 28.04.2020
 29.04.2020
