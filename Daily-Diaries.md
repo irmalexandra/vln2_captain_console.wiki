@@ -1,6 +1,6 @@
 Here are the diaries of everyone in the project:
 
-[Loki](https://github.com/lokialex/VLN2_43/wiki/Daily-Diary---Loki)
+[Loki](https://github.com/lokialex/VLN2_43/wiki/Loki_Hopkins-Daily_Diary)
 
 [Rikki](https://github.com/lokialex/VLN2_43/wiki/Daily-diary-Rikki)
 
