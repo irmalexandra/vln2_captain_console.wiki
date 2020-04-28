@@ -1,7 +1,7 @@
 **27.4.2020**
 
 Ríkharður Friðgeirsson
-Var að vinna í:
+var að vinna í:
 * Notendahópagreiningu
 * Kröfulistanum
 * Notkunartilvikum
@@ -9,14 +9,14 @@ Var að vinna í:
 * Viðtöl við notendur
 
 Loki Alexander Hopkins
-Var að vinna í:
+var að vinna í:
 * Notendahópagreiningu
 * Kröfulistanum
 * Notkunartilvikum
 * Wireframes/Prototypes
 
 Margrét Guðmundsdóttir
-Var að vinna í:
+var að vinna í:
 * Kröfulisti
 * Notkunartilvik
 * Útlitshönnun
@@ -24,13 +24,29 @@ Var að vinna í:
 * Almenn yfirferð á texta
 
 Emil Örn Kristjánsson 
-Var að vinna í:
+var að vinna í:
 * Leitaði að innblæstri frá öðrum leikjavefsíðum
 * Wireframes/Prototypes
 * Notendahópagreiningu
 * Notkunartilvik
 
 **28.4.2020**
+
+Ríkharður Friðgeirsson
+var að vinna í:
+
+
+Loki Alexander Hopkins
+var að vinna í:
+
+
+Margrét Guðmundsdóttir
+var að vinna í:
+
+
+Emil Örn Kristjánsson 
+var að vinna í:
+
 
 **29.4.2020**
 
