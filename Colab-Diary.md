@@ -1,4 +1,5 @@
 **27.04.2020**
+
 Ríkharður Friðgeirsson
 Var að vinna í:
 * Notendahópagreiningu
