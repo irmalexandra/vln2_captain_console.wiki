@@ -42,7 +42,10 @@ var að vinna í:
 
 Margrét Guðmundsdóttir
 var að vinna í:
-
+* Skráning á niðurstöðum úr notendaprófunum
+* Inngangur
+* Lokaorð
+* Uppsetning á skýrslu
 
 Emil Örn Kristjánsson 
 var að vinna í:
