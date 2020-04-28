@@ -1,7 +1,6 @@
 27.04.2020:
 
-Today I started working on the Requirement Report, mostly creating the bone structure of the report.
-
+Today I started working on the Requirement Report, creating wireframes and finding all A priority functional requirements. Finished all use cases as well.
 
 
 
