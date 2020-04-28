@@ -11,6 +11,7 @@ I then spent the rest of the day either working on the wire frames and sometimes
 Dear diary, today we finished pretty much everything regarding the requirement analysis report. 
 Rikki and Loki also reclaimed their former status as "Friend" or "underling" by not being mean to me today, hence they're back on the 10/10 train.
 
+![](https://media.discordapp.net/attachments/689117813100642353/704740441857327144/Untitled.png?width=505&height=672)
 
 29.4.2020
 
