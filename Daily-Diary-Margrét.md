@@ -6,6 +6,8 @@ Kröfulisti, notkunartilvik, útlitshönnun og notendaprófanir ásamt almennri 
   
 28.04.2020
 
+Skráning á niðurstöðum úr notendaprófunum, inngangur, lokaorð, uppsetning á skýrslu
+
 29.04.2020
 
 30.04.2020
