@@ -25,7 +25,7 @@ Var að vinna í:
 
 Emil Örn Kristjánsson 
 Var að vinna í:
-* Leitaði að innblástri frá öðrum leikjavefsíðum
+* Leitaði að innblæstri frá öðrum leikjavefsíðum
 * Wireframes/Prototypes
 * Notendahópagreiningu
 * Notkunartilvik
