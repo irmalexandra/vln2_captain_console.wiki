@@ -34,11 +34,15 @@ var að vinna í:
 
 Ríkharður Friðgeirsson
 var að vinna í:
-
+* Horfa á fyrirlestra til að kynnast Django
+* Yfirferð á skýrslu
+* B og C kröfur
 
 Loki Alexander Hopkins
 var að vinna í:
-
+* Horfa á fyrirlestra til að kynnast Django
+* B og C kröfur
+* Stóra myndin
 
 Margrét Guðmundsdóttir
 var að vinna í:
