@@ -1,7 +1,6 @@
 This is my Daily diary
 
 27.04
-Ríkharður Friðgeirsson var að vinna í:
 * Notendahópagreiningu
 * Kröfulistanum
 * Notkunartilvikum
@@ -9,7 +8,6 @@ Ríkharður Friðgeirsson var að vinna í:
 * Viðtöl við notendur
 
 28.04
-Ríkharður Friðgeirsson var að vinna í:
 * Kynna mér Django
 * Wireframes
 * Yfirferð á skýrslu
