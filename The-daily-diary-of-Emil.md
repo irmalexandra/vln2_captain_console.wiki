@@ -16,7 +16,7 @@ Rikki and Loki also reclaimed their former status as "Friend" or "underling" by 
 
 29.4.2020
 Dear diary, today was pretty chill due to the fact that we pretty much finished all we had to do for today yesterday. The people did start working ahead though, much like myself for the first 2-3 hours. I spent the majority of the day learning how to code in Django, it's super weird sometimes, and other times you get errors that make absolutely 0 sense. But that's okay, because I only leave room for positivity and anger in my life, all else is not healthy. The kiddos pretty much finished the next step for the wireframe after I tought them through force and anger that it matters whether you're editing the assets, or copies of the assets. I believe my little youngins are now almost as good at figma as I am, this makes me happy, but also less special.
-[](https://media.discordapp.net/attachments/689117813100642353/705169020009185461/yes.png) 
+![](https://media.discordapp.net/attachments/689117813100642353/705169020009185461/yes.png)
 
 30.4.2020
 
