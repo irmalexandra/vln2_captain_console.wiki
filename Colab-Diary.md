@@ -58,6 +58,22 @@ var að vinna í:
 
 **29.4.2020**
 
+Ríkharður Friðgeirsson
+var að vinna í: 
+
+Loki Alexander Hopkins
+var að vinna í:
+
+Margrét Guðmundsdóttir
+var að vinna í:
+* Loka yfirferð á þarfagreiningarskýrslu
+* Uppsetning á hönnunarskýrslu
+* Navigation diagram
+* Horfa á Django fyrirlestra 
+
+Emil Örn Kristjánsson 
+var að vinna í:
+
 **30.4.2020**
 
 **1.5.2020**
