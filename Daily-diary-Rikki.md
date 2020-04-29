@@ -8,6 +8,12 @@ Ríkharður Friðgeirsson var að vinna í:
 * Wireframes/Prototypes
 * Viðtöl við notendur
 
+28.04
+Ríkharður Friðgeirsson var að vinna í:
+* Kynna mér Django
+* Wireframes
+* Yfirferð á skýrslu
+
 
 
 
