@@ -43,6 +43,7 @@ var að vinna í:
 * Horfa á fyrirlestra til að kynnast Django
 * B og C kröfur
 * Stóra myndin
+* Wireframe notendaviðtal
 
 Margrét Guðmundsdóttir
 var að vinna í:
