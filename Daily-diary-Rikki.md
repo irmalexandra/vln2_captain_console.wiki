@@ -14,6 +14,10 @@ Ríkharður Friðgeirsson var að vinna í:
 * Wireframes
 * Yfirferð á skýrslu
 
+29.04
+* Prototypes
+
+
 
 
 
