@@ -1,43 +1,53 @@
-Week 1:
+**27.4.2020**
 
-27.04.2020
+* Kröfulisti
+* Notkunartilvik
+* Útlitshönnun
+* Notendaprófanir 
+* Almenn yfirferð á texta
 
-Kröfulisti, notkunartilvik, útlitshönnun og notendaprófanir ásamt almennri yfirferð á texta.
-  
-28.04.2020
+**28.4.2020**
 
-Skráning á niðurstöðum úr notendaprófunum, inngangur, lokaorð, uppsetning á skýrslu
+* Skráning á niðurstöðum úr notendaprófunum
+* Inngangur
+* Lokaorð
+* Uppsetning á skýrslu
 
-29.04.2020
+**29.4.2020**
 
-30.04.2020
+* Loka yfirferð á þarfagreiningarskýrslu
+* Uppsetning á hönnunarskýrslu
+* Navigation diagram
+* Horfa á Django fyrirlestra 
 
-01.05.2020
+**30.4.2020**
 
+**1.5.2020**
 
-Week 2:
+**2.5.2020**
 
-04.05.2020
+**3.5.2020**
 
-05.05.2020
+**4.5.2020**
 
-06.05.2020
+**5.5.2020**
 
-07.05.2020
+**6.5.2020**
 
-08.05.2020
+**7.5.2020**
 
+**8.5.2020**
 
-Week 3:
+**9.5.2020**
 
-11.05.2020
+**10.5.2020**
 
-12.05.2020
+**11.5.2020**
 
-13.05.2020
+**12.5.2020**
 
-14.05.2020
+**13.5.2020**
 
-15.05.2020
+**14.5.2020**
 
-[Return home](https://github.com/lokialex/VLN2_43/wiki/Daily-Diaries)
+**15.5.2020**
