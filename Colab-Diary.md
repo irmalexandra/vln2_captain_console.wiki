@@ -40,7 +40,7 @@ var að vinna í:
 
 Loki Alexander Hopkins
 var að vinna í:
-* Horfa á fyrirlestra til að kynnast Django
+* Horfa á Django fyrirlestra
 * B og C kröfur
 * Stóra myndin
 * Wireframe notendaviðtal
@@ -63,6 +63,10 @@ var að vinna í:
 
 Loki Alexander Hopkins
 var að vinna í:
+* Prototype hönnun
+* Leiti uppi dæmi um classarit fyrir django kerfi
+* Setja upp Candy Queen vefsíðu
+* Horfa á Django fyrirlestra
 
 Margrét Guðmundsdóttir
 var að vinna í:
