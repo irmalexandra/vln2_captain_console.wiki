@@ -59,7 +59,11 @@ var að vinna í:
 **29.4.2020**
 
 Ríkharður Friðgeirsson
-var að vinna í: 
+var að vinna í:
+29.04
+Prototypes
+Candy Queen
+Skoða, Navigational Diagram, Class Diagram og State Diagrams 
 
 Loki Alexander Hopkins
 var að vinna í:
