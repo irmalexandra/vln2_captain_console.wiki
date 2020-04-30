@@ -54,7 +54,8 @@ var að vinna í:
 
 Emil Örn Kristjánsson 
 var að vinna í:
-
+* Candy queen lærdómi
+* yfirferð á wireframes í figma
 
 **29.4.2020**
 
@@ -80,6 +81,9 @@ var að vinna í:
 
 Emil Örn Kristjánsson 
 var að vinna í:
+* Halda áfram með django lærdóm (Candy queen)
+* yfirferð á skýrslu
+
 
 **30.4.2020**
 
