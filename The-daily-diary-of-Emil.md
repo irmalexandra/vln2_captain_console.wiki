@@ -19,6 +19,11 @@ Dear diary, today was pretty chill due to the fact that we pretty much finished 
 ![](https://media.discordapp.net/attachments/689117813100642353/705169020009185461/yes.png)
 
 30.4.2020
+> Prototype
+> interviews
+> Happy paths
+
+
 
 
 1.5.2020
