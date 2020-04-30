@@ -22,6 +22,12 @@
 
 **30.4.2020**
 
+* Hönnunarskýrsla
+* Frumgerð
+* Notendaprófanir
+* Django fyrirlestrar
+* Candy queen æfingarverkefni
+
 **1.5.2020**
 
 **2.5.2020**
