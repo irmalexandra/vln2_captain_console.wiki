@@ -176,20 +176,140 @@ var að vinna í:
 
 **6.5.2020**
 
+Ríkharður Friðgeirsson
+var að vinna í:
+
+Loki Alexander Hopkins
+var að vinna í:
+
+Margrét Guðmundsdóttir
+var að vinna í:
+
+Emil Örn Kristjánsson 
+var að vinna í:
+
 **7.5.2020**
+
+Ríkharður Friðgeirsson
+var að vinna í:
+
+Loki Alexander Hopkins
+var að vinna í:
+
+Margrét Guðmundsdóttir
+var að vinna í:
+
+Emil Örn Kristjánsson 
+var að vinna í:
 
 **8.5.2020**
 
+Ríkharður Friðgeirsson
+var að vinna í:
+
+Loki Alexander Hopkins
+var að vinna í:
+
+Margrét Guðmundsdóttir
+var að vinna í:
+
+Emil Örn Kristjánsson 
+var að vinna í:
+
 **9.5.2020**
+
+Ríkharður Friðgeirsson
+var að vinna í:
+
+Loki Alexander Hopkins
+var að vinna í:
+
+Margrét Guðmundsdóttir
+var að vinna í:
+
+Emil Örn Kristjánsson 
+var að vinna í:
 
 **10.5.2020**
 
+Ríkharður Friðgeirsson
+var að vinna í:
+
+Loki Alexander Hopkins
+var að vinna í:
+
+Margrét Guðmundsdóttir
+var að vinna í:
+
+Emil Örn Kristjánsson 
+var að vinna í:
+
 **11.5.2020**
+
+Ríkharður Friðgeirsson
+var að vinna í:
+
+Loki Alexander Hopkins
+var að vinna í:
+
+Margrét Guðmundsdóttir
+var að vinna í:
+
+Emil Örn Kristjánsson 
+var að vinna í:
 
 **12.5.2020**
 
+Ríkharður Friðgeirsson
+var að vinna í:
+
+Loki Alexander Hopkins
+var að vinna í:
+
+Margrét Guðmundsdóttir
+var að vinna í:
+
+Emil Örn Kristjánsson 
+var að vinna í:
+
 **13.5.2020**
+
+Ríkharður Friðgeirsson
+var að vinna í:
+
+Loki Alexander Hopkins
+var að vinna í:
+
+Margrét Guðmundsdóttir
+var að vinna í:
+
+Emil Örn Kristjánsson 
+var að vinna í:
 
 **14.5.2020**
 
+Ríkharður Friðgeirsson
+var að vinna í:
+
+Loki Alexander Hopkins
+var að vinna í:
+
+Margrét Guðmundsdóttir
+var að vinna í:
+
+Emil Örn Kristjánsson 
+var að vinna í:
+
 **15.5.2020**
+
+Ríkharður Friðgeirsson
+var að vinna í:
+
+Loki Alexander Hopkins
+var að vinna í:
+
+Margrét Guðmundsdóttir
+var að vinna í:
+
+Emil Örn Kristjánsson 
+var að vinna í:
