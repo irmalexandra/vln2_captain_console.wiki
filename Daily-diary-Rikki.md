@@ -14,6 +14,8 @@ This is my Daily diary
 
 29.04
 * Prototypes
+* Candy Queen
+* Skoða, Navigational Diagram, Class Diagram og State Diagrams
 
 
 
