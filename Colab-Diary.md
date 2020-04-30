@@ -67,7 +67,7 @@ var að vinna í:
 Loki Alexander Hopkins
 var að vinna í:
 * Prototype hönnun
-* Skoða ýmis dæmi um classarit fyrir django kerfi
+* Skoða ýmis dæmi um klasarit fyrir django kerfi
 * Setja upp Candy Queen vefsíðu
 * Horfa á Django fyrirlestra
 
