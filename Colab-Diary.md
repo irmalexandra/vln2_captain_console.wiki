@@ -87,15 +87,92 @@ var að vinna í:
 
 **30.4.2020**
 
+Ríkharður Friðgeirsson
+var að vinna í:
+
+Loki Alexander Hopkins
+var að vinna í:
+
+Margrét Guðmundsdóttir
+var að vinna í:
+* Hönnunarskýrsla
+* Frumgerð
+* Notendaprófanir
+* Django fyrirlestrar
+* Candy queen æfingarverkefni 
+
+Emil Örn Kristjánsson 
+var að vinna í:
+
 **1.5.2020**
+
+Ríkharður Friðgeirsson
+var að vinna í:
+
+Loki Alexander Hopkins
+var að vinna í:
+
+Margrét Guðmundsdóttir
+var að vinna í:
+
+Emil Örn Kristjánsson 
+var að vinna í:
 
 **2.5.2020**
 
+Ríkharður Friðgeirsson
+var að vinna í:
+
+Loki Alexander Hopkins
+var að vinna í:
+
+Margrét Guðmundsdóttir
+var að vinna í:
+
+Emil Örn Kristjánsson 
+var að vinna í:
+
 **3.5.2020**
+
+Ríkharður Friðgeirsson
+var að vinna í:
+
+Loki Alexander Hopkins
+var að vinna í:
+
+Margrét Guðmundsdóttir
+var að vinna í:
+
+Emil Örn Kristjánsson 
+var að vinna í:
 
 **4.5.2020**
 
+Ríkharður Friðgeirsson
+var að vinna í:
+
+Loki Alexander Hopkins
+var að vinna í:
+
+Margrét Guðmundsdóttir
+var að vinna í:
+
+Emil Örn Kristjánsson 
+var að vinna í:
+
 **5.5.2020**
+
+Ríkharður Friðgeirsson
+var að vinna í:
+
+Loki Alexander Hopkins
+var að vinna í:
+
+Margrét Guðmundsdóttir
+var að vinna í:
+
+Emil Örn Kristjánsson 
+var að vinna í:
 
 **6.5.2020**
 
