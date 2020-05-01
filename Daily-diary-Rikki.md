@@ -17,7 +17,7 @@ This is my Daily diary
 * Candy Queen
 * Skoða, Navigational Diagram, Class Diagram og State Diagrams
 
-29.04
+30.04
 * Flowchart
 * Sate Diagramm
 * Class Diagram
