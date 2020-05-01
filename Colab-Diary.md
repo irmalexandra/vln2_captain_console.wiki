@@ -316,12 +316,16 @@ var að vinna í:
 Ríkharður Friðgeirsson
 var að vinna í:
 *
+
 Loki Alexander Hopkins
 var að vinna í:
 *
+
 Margrét Guðmundsdóttir
 var að vinna í:
 *
+
 Emil Örn Kristjánsson 
 var að vinna í:
 *
+
