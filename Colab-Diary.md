@@ -90,14 +90,17 @@ var að vinna í:
 Ríkharður Friðgeirsson
 var að vinna í:
 * Flowchart
-* Sate Diagramm
+* State Diagram
 * Class Diagram
 * Bootstrap Tutorial
 * Notendaviðtöl
 
 Loki Alexander Hopkins
 var að vinna í:
-
+Notendaviðtöl
+Class Diagram
+Prototypes
+Candy Queen uppsetningu
 Margrét Guðmundsdóttir
 var að vinna í:
 * Hönnunarskýrsla
