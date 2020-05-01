@@ -273,59 +273,54 @@ var að vinna í:
 
 Ríkharður Friðgeirsson
 var að vinna í:
-*
+
 Loki Alexander Hopkins
 var að vinna í:
-*
+
 Margrét Guðmundsdóttir
 var að vinna í:
-*
+
 Emil Örn Kristjánsson 
 var að vinna í:
-*
+
 **13.5.2020**
 
 Ríkharður Friðgeirsson
 var að vinna í:
-*
+
 Loki Alexander Hopkins
 var að vinna í:
-*
+
 Margrét Guðmundsdóttir
 var að vinna í:
-*
+
 Emil Örn Kristjánsson 
 var að vinna í:
-*
+
 **14.5.2020**
 
 Ríkharður Friðgeirsson
 var að vinna í:
-*
+
 Loki Alexander Hopkins
 var að vinna í:
-*
+
 Margrét Guðmundsdóttir
 var að vinna í:
-*
+
 Emil Örn Kristjánsson 
 var að vinna í:
-*
+
 **15.5.2020**
 
 Ríkharður Friðgeirsson
 var að vinna í:
-*
 
 Loki Alexander Hopkins
 var að vinna í:
-*
 
 Margrét Guðmundsdóttir
 var að vinna í:
-*
 
 Emil Örn Kristjánsson 
 var að vinna í:
-*
-
