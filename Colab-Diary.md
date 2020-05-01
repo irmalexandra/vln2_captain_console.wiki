@@ -97,10 +97,11 @@ var að vinna í:
 
 Loki Alexander Hopkins
 var að vinna í:
-Notendaviðtöl
-Class Diagram
-Prototypes
-Candy Queen uppsetningu
+* Notendaviðtöl
+* Class Diagram
+* Prototypes
+* Candy Queen uppsetningu
+
 Margrét Guðmundsdóttir
 var að vinna í:
 * Hönnunarskýrsla
