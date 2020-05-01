@@ -123,6 +123,8 @@ var að vinna í:
 
 Margrét Guðmundsdóttir
 var að vinna í:
+* Klára hönnunarskýrslu
+* Git
 
 Emil Örn Kristjánsson 
 var að vinna í:
