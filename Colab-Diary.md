@@ -89,6 +89,11 @@ var að vinna í:
 
 Ríkharður Friðgeirsson
 var að vinna í:
+* Flowchart
+* Sate Diagramm
+* Class Diagram
+* Bootstrap Tutorial
+* Notendaviðtöl
 
 Loki Alexander Hopkins
 var að vinna í:
