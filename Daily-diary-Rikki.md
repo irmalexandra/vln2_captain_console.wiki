@@ -22,6 +22,7 @@ This is my Daily diary
 * Sate Diagramm
 * Class Diagram
 * Bootstrap Tutorial
+* Notendaviðtöl
 
 
 
