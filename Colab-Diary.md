@@ -115,6 +115,7 @@ var að vinna í:
 * Happy paths 100%
 * interviews
 * Yfirferð
+* bæta aðeins í wireframes þar sem vantaði
 
 **1.5.2020**
 
