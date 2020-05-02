@@ -124,6 +124,9 @@ var að vinna í:
 
 Loki Alexander Hopkins
 var að vinna í:
+Git vesen
+Klára hönnunarskýrslu
+Stilla upp Captain_Console kerfinu
 
 Margrét Guðmundsdóttir
 var að vinna í:
@@ -142,6 +145,8 @@ var að vinna í:
 
 Loki Alexander Hopkins
 var að vinna í:
+Meira git vesen
+byrja uppsetningu á authentication og profiles
 
 Margrét Guðmundsdóttir
 var að vinna í:
