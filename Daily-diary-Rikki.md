@@ -24,6 +24,11 @@ This is my Daily diary
 * Bootstrap Tutorial
 * Notendaviðtöl
 
+01.05
+* Uppsettning á Project
+* Uppsettning á Git
+* Debugging á Project og Git
+
 
 
 
