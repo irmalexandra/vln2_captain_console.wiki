@@ -27,7 +27,7 @@ Dear diary, today was pretty chill due to the fact that we pretty much finished 
 
 
 1.5.2020
-
+Everything regarding building the base for captain console
 2.5.2020
 
 3.5.2020
