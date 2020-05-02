@@ -113,9 +113,9 @@ var að vinna í:
 Emil Örn Kristjánsson 
 var að vinna í:
 * Happy paths 100%
-* interviews
+* Interviews
 * Yfirferð
-* bæta aðeins í wireframes þar sem vantaði
+* Bæta aðeins í wireframes þar sem vantaði
 
 **1.5.2020**
 
