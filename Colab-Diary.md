@@ -112,6 +112,9 @@ var að vinna í:
 
 Emil Örn Kristjánsson 
 var að vinna í:
+* Happy paths 100%
+* interviews
+* Yfirferð
 
 **1.5.2020**
 
@@ -128,6 +131,8 @@ var að vinna í:
 
 Emil Örn Kristjánsson 
 var að vinna í:
+* Git veseni
+* forrita
 
 **2.5.2020**
 
