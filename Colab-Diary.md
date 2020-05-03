@@ -157,6 +157,9 @@ var að vinna í:
 
 Emil Örn Kristjánsson 
 var að vinna í:
+* Games
+* DB 
+
 
 **3.5.2020**
 
