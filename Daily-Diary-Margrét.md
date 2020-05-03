@@ -30,7 +30,14 @@
 
 **1.5.2020**
 
+* Klára hönnunarskýrslu
+* Git
+
 **2.5.2020**
+* Git
+* Útlitspælingar
+* Consoles
+* DB pælingar
 
 **3.5.2020**
 
