@@ -174,6 +174,10 @@ var að vinna í:
 
 Emil Örn Kristjánsson 
 var að vinna í:
+* Games síðan (filter etc)
+* Offers síðan
+* Search function
+* Smá DB fúsk
 
 **4.5.2020**
 
