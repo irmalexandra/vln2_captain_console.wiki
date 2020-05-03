@@ -171,6 +171,10 @@ var að vinna í:
 
 Margrét Guðmundsdóttir
 var að vinna í:
+* Consoles
+* Offers
+* Favicon
+* Dummy data
 
 Emil Örn Kristjánsson 
 var að vinna í:
