@@ -197,6 +197,7 @@ var að vinna í:
 Emil Örn Kristjánsson 
 var að vinna í:
 
+
 **5.5.2020**
 
 Ríkharður Friðgeirsson
@@ -210,6 +211,8 @@ var að vinna í:
 
 Emil Örn Kristjánsson 
 var að vinna í:
+* Cart function
+* DB fix fyrir Cart
 
 **6.5.2020**
 
