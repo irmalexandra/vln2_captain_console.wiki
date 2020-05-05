@@ -50,6 +50,7 @@
 * Filter og sort
 
 **5.5.2020**
+* Profile og edit profile útlitshönnun
 
 **6.5.2020**
 
