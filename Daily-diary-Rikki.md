@@ -29,6 +29,27 @@ This is my Daily diary
 * Uppsettning á Git
 * Debugging á Project og Git
 
+02.05
+* Git vesen
+* Project vesen
+* Redesign á UI
+* Batman fyrir Hópinn
+
+03.05
+* Setja upp base
+* Setja upp Navbar
+* Setja upp Header og Footer
+* Git vesen
+* Batman fyrir Hópinn
+
+04.05
+* CSS
+* Games Display
+* Games Details
+* Batman fyrir Hópinn
+
+
+
 
 
 
