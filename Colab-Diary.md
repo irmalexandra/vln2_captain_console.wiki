@@ -240,6 +240,8 @@ var að vinna í:
 
 Emil Örn Kristjánsson 
 var að vinna í:
+* cart function fyrir anonymous user
+* meira cart dót tbh
 
 
 **6.5.2020**
