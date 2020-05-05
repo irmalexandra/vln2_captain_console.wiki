@@ -40,8 +40,14 @@
 * DB pælingar
 
 **3.5.2020**
+* Git
+* Útlitspælingar
+* Consoles
+* DB pælingar
 
 **4.5.2020**
+* Myndbönd (candy queen og bootstrap)
+* Filter og sort
 
 **5.5.2020**
 
