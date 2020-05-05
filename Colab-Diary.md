@@ -121,6 +121,9 @@ var að vinna í:
 
 Ríkharður Friðgeirsson
 var að vinna í:
+* Uppsettning á Project
+* Uppsettning á Git
+* Debugging á Project og Git
 
 Loki Alexander Hopkins
 var að vinna í:
@@ -142,6 +145,10 @@ var að vinna í:
 
 Ríkharður Friðgeirsson
 var að vinna í:
+* Git vesen
+* Project vesen
+* Redesign á UI
+* Batman fyrir Hópinn
 
 Loki Alexander Hopkins
 var að vinna í:
@@ -165,6 +172,11 @@ var að vinna í:
 
 Ríkharður Friðgeirsson
 var að vinna í:
+* Setja upp base
+* Setja upp Navbar
+* Setja upp Header og Footer
+* Git vesen
+* Batman fyrir Hópinn
 
 Loki Alexander Hopkins
 var að vinna í:
@@ -190,6 +202,11 @@ var að vinna í:
 
 Ríkharður Friðgeirsson
 var að vinna í:
+* CSS
+* Games Display
+* Games Details
+* Batman fyrir Hópinn
+
 
 Loki Alexander Hopkins
 var að vinna í:
