@@ -193,7 +193,7 @@ var að vinna í:
 
 Margrét Guðmundsdóttir
 var að vinna í:
-* Myndbönd (candy queen og bootstrap)
+* Myndbönd (django og bootstrap)
 * Filter og sort
 
 Emil Örn Kristjánsson 
