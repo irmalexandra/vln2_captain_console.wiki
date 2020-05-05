@@ -168,6 +168,9 @@ var að vinna í:
 
 Loki Alexander Hopkins
 var að vinna í:
+* Registration
+* Login ferlinum
+* Profile og edit profile
 
 Margrét Guðmundsdóttir
 var að vinna í:
@@ -190,6 +193,9 @@ var að vinna í:
 
 Loki Alexander Hopkins
 var að vinna í:
+* Registration
+* Login ferlinum
+* Profile og edit profile
 
 Margrét Guðmundsdóttir
 var að vinna í:
@@ -208,6 +214,9 @@ var að vinna í:
 
 Loki Alexander Hopkins
 var að vinna í:
+* Fínpússa Registration
+* Fínpússa Login ferlinum
+* Fínpússa Profile og edit profile
 
 Margrét Guðmundsdóttir
 var að vinna í:
