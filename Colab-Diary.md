@@ -258,6 +258,7 @@ var að vinna í:
 
 Emil Örn Kristjánsson 
 var að vinna í:
+* Cart all day 
 
 **7.5.2020**
 
@@ -272,7 +273,8 @@ var að vinna í:
 
 Emil Örn Kristjánsson 
 var að vinna í:
-
+* Cart
+* fix "add to cart" buttons everywhere
 **8.5.2020**
 
 Ríkharður Friðgeirsson
