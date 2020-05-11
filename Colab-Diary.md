@@ -324,6 +324,8 @@ var að vinna í:
 
 Loki Alexander Hopkins
 var að vinna í:
+Major code optimization 
+Merging product cards and details
 
 Margrét Guðmundsdóttir
 var að vinna í:
