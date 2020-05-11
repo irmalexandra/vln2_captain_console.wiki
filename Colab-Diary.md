@@ -275,6 +275,7 @@ Emil Örn Kristjánsson
 var að vinna í:
 * Cart
 * fix "add to cart" buttons everywhere
+
 **8.5.2020**
 
 Ríkharður Friðgeirsson
@@ -288,6 +289,7 @@ var að vinna í:
 
 Emil Örn Kristjánsson 
 var að vinna í:
+* Even more cart stuff
 
 **9.5.2020**
 
@@ -302,6 +304,7 @@ var að vinna í:
 
 Emil Örn Kristjánsson 
 var að vinna í:
+* Vacation
 
 **10.5.2020**
 
@@ -316,6 +319,8 @@ var að vinna í:
 
 Emil Örn Kristjánsson 
 var að vinna í:
+* overview
+* vacation
 
 **11.5.2020**
 
@@ -332,6 +337,7 @@ var að vinna í:
 
 Emil Örn Kristjánsson 
 var að vinna í:
+*Finished cart
 
 **12.5.2020**
 
