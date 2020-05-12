@@ -237,7 +237,7 @@ var að vinna í:
 
 Margrét Guðmundsdóttir
 var að vinna í:
-* Profile og edit profile útlitshönnun
+* Profile og edit profile
 
 Emil Örn Kristjánsson 
 var að vinna í:
@@ -255,6 +255,7 @@ var að vinna í:
 
 Margrét Guðmundsdóttir
 var að vinna í:
+* Profile og edit profile útlitshönnun
 
 Emil Örn Kristjánsson 
 var að vinna í:
