@@ -53,6 +53,7 @@
 * Profile og edit profile útlitshönnun
 
 **6.5.2020**
+* Profile og edit profile
 
 **7.5.2020**
 
