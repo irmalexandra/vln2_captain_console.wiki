@@ -338,7 +338,7 @@ var að vinna í:
 
 Emil Örn Kristjánsson 
 var að vinna í:
-*klára cart
+* klára cart
 
 **12.5.2020**
 
@@ -353,7 +353,7 @@ var að vinna í:
 
 Emil Örn Kristjánsson 
 var að vinna í:
-*átta mig á að cart er ekki enn búið
+* átta mig á að cart er ekki enn búið
 
 **13.5.2020**
 
@@ -368,8 +368,8 @@ var að vinna í:
 
 Emil Örn Kristjánsson 
 var að vinna í:
-*breytingar á öllu cart modelinu
-*laga cart eftir breytingar
+* breytingar á öllu cart modelinu
+* laga cart eftir breytingar
 
 **14.5.2020**
 
