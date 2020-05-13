@@ -252,6 +252,7 @@ var að vinna í:
 
 Loki Alexander Hopkins
 var að vinna í:
+* Innskráningarferli
 
 Margrét Guðmundsdóttir
 var að vinna í:
@@ -268,6 +269,8 @@ var að vinna í:
 
 Loki Alexander Hopkins
 var að vinna í:
+* Innskráningarferli
+* Profile
 
 Margrét Guðmundsdóttir
 var að vinna í:
@@ -299,6 +302,7 @@ var að vinna í:
 
 Loki Alexander Hopkins
 var að vinna í:
+* Meira profile dót
 
 Margrét Guðmundsdóttir
 var að vinna í:
@@ -347,6 +351,7 @@ var að vinna í:
 
 Loki Alexander Hopkins
 var að vinna í:
+* Order history á profile síðunni
 
 Margrét Guðmundsdóttir
 var að vinna í:
@@ -362,6 +367,7 @@ var að vinna í:
 
 Loki Alexander Hopkins
 var að vinna í:
+* klára order history á profile síðunni
 
 Margrét Guðmundsdóttir
 var að vinna í:
