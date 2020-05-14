@@ -55,7 +55,7 @@ var að vinna í:
 Emil Örn Kristjánsson 
 var að vinna í:
 * Candy queen lærdómi
-* yfirferð á wireframes í figma
+* Yfirferð á wireframes í figma
 
 **29.4.2020**
 
@@ -82,7 +82,7 @@ var að vinna í:
 Emil Örn Kristjánsson 
 var að vinna í:
 * Halda áfram með django lærdóm (Candy queen)
-* yfirferð á skýrslu
+* Yfirferð á skýrslu
 
 
 **30.4.2020**
@@ -121,8 +121,8 @@ var að vinna í:
 
 Ríkharður Friðgeirsson
 var að vinna í:
-* Uppsettning á Project
-* Uppsettning á Git
+* Uppsetning á Project
+* Uppsetning á Git
 * Debugging á Project og Git
 
 Loki Alexander Hopkins
@@ -139,7 +139,7 @@ var að vinna í:
 Emil Örn Kristjánsson 
 var að vinna í:
 * Git veseni
-* forrita
+* Forrita
 
 **2.5.2020**
 
@@ -244,8 +244,8 @@ var að vinna í:
 
 Emil Örn Kristjánsson 
 var að vinna í:
-* cart function fyrir anonymous user
-* meira cart dót tbh
+* Cart function fyrir anonymous user
+* Meira cart dót tbh
 
 
 **6.5.2020**
@@ -285,11 +285,13 @@ var að vinna í:
 
 Margrét Guðmundsdóttir
 var að vinna í:
+* Eignaðist barn
+
 
 Emil Örn Kristjánsson 
 var að vinna í:
 * Cart
-* lag "add to cart" takkana allsstaðar
+* Laga "add to cart" takkana alls staðar
 
 **8.5.2020**
 
@@ -305,6 +307,7 @@ var að vinna í:
 
 Margrét Guðmundsdóttir
 var að vinna í:
+* Barneignarleyfi
 
 Emil Örn Kristjánsson 
 var að vinna í:
@@ -314,7 +317,7 @@ var að vinna í:
 
 Ríkharður Friðgeirsson
 var að vinna í:
-* frí
+* Frí
 
 Loki Alexander Hopkins
 var að vinna í:
@@ -322,6 +325,7 @@ var að vinna í:
 
 Margrét Guðmundsdóttir
 var að vinna í:
+* Helgarfrí
 
 Emil Örn Kristjánsson 
 var að vinna í:
@@ -331,20 +335,20 @@ var að vinna í:
 
 Ríkharður Friðgeirsson
 var að vinna í:
-* létt yfirferð
-* frí
-
+* Létt yfirferð
+* Frí
 
 Loki Alexander Hopkins
 var að vinna í:
 
 Margrét Guðmundsdóttir
 var að vinna í:
+* Helgarfrí
 
 Emil Örn Kristjánsson 
 var að vinna í:
-* létt yfirferð
-* frí
+* Létt yfirferð
+* Frí
 
 **11.5.2020**
 
@@ -357,15 +361,16 @@ var að vinna í:
 
 Loki Alexander Hopkins
 var að vinna í:
-Major code optimization 
-Merging product cards and details
+* Major code optimization 
+* Merging product cards and details
 
 Margrét Guðmundsdóttir
 var að vinna í:
+* Barneignarleyfi
 
 Emil Örn Kristjánsson 
 var að vinna í:
-* klára cart
+* Klára cart
 
 **12.5.2020**
 
@@ -373,7 +378,7 @@ Ríkharður Friðgeirsson
 var að vinna í:
 * Debugging
 * Recently Viewed
-* Heildar yfirferð
+* Heildaryfirferð
 * Aðstoða aðra meðlimi hópsins
 
 
@@ -383,10 +388,11 @@ var að vinna í:
 
 Margrét Guðmundsdóttir
 var að vinna í:
+* Létt styling fínpússun
 
 Emil Örn Kristjánsson 
 var að vinna í:
-* átta mig á að cart er ekki enn búið
+* Átta mig á að cart er ekki enn búið
 
 **13.5.2020**
 
@@ -400,15 +406,16 @@ var að vinna í:
 
 Loki Alexander Hopkins
 var að vinna í:
-* klára order history á profile síðunni
+* Klára order history á profile síðunni
 
 Margrét Guðmundsdóttir
 var að vinna í:
+* Létt yfirferð á kerfinu
 
 Emil Örn Kristjánsson 
 var að vinna í:
-* breytingar á öllu cart modelinu
-* laga cart eftir breytingar
+* Breytingar á öllu cart modelinu
+* Laga cart eftir breytingar
 
 **14.5.2020**
 
@@ -421,6 +428,7 @@ var að vinna í:
 
 Margrét Guðmundsdóttir
 var að vinna í:
+* Myndbandsupptaka
 
 Emil Örn Kristjánsson 
 var að vinna í:
