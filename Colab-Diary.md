@@ -148,7 +148,7 @@ var að vinna í:
 * Git vesen
 * Project vesen
 * Redesign á UI
-* Batman fyrir Hópinn
+* Aðstoða aðra meðlimi hópsins
 
 Loki Alexander Hopkins
 var að vinna í:
@@ -176,7 +176,7 @@ var að vinna í:
 * Setja upp Navbar
 * Setja upp Header og Footer
 * Git vesen
-* Batman fyrir Hópinn
+* Aðstoða aðra meðlimi hópsins
 
 Loki Alexander Hopkins
 var að vinna í:
@@ -205,7 +205,7 @@ var að vinna í:
 * CSS
 * Games Display
 * Games Details
-* Batman fyrir Hópinn
+* Aðstoða aðra meðlimi hópsins
 
 
 Loki Alexander Hopkins
@@ -228,6 +228,9 @@ var að vinna í:
 
 Ríkharður Friðgeirsson
 var að vinna í:
+* Debugging
+* Byrja á Recently viewed
+* Aðstoða aðra meðlimi hópsins
 
 Loki Alexander Hopkins
 var að vinna í:
@@ -249,6 +252,10 @@ var að vinna í:
 
 Ríkharður Friðgeirsson
 var að vinna í:
+* Recently viewed
+* Yfirferð á HTML
+* Styling
+* Aðstoða aðra meðlimi hópsins
 
 Loki Alexander Hopkins
 var að vinna í:
@@ -266,6 +273,10 @@ var að vinna í:
 
 Ríkharður Friðgeirsson
 var að vinna í:
+* Fínpússun á HTML
+* Debugging
+* CSS
+* Aðstoða aðra meðlimi hópsins
 
 Loki Alexander Hopkins
 var að vinna í:
@@ -284,6 +295,10 @@ var að vinna í:
 
 Ríkharður Friðgeirsson
 var að vinna í:
+* Testing
+* HTML
+* Recently Viewed Anonymous
+* Aðstoða aðra meðlimi hópsins
 
 Loki Alexander Hopkins
 var að vinna í:
@@ -299,6 +314,7 @@ var að vinna í:
 
 Ríkharður Friðgeirsson
 var að vinna í:
+* frí
 
 Loki Alexander Hopkins
 var að vinna í:
@@ -315,6 +331,9 @@ var að vinna í:
 
 Ríkharður Friðgeirsson
 var að vinna í:
+* létt yfirferð
+* frí
+
 
 Loki Alexander Hopkins
 var að vinna í:
@@ -331,6 +350,10 @@ var að vinna í:
 
 Ríkharður Friðgeirsson
 var að vinna í:
+* HTML
+* CSS
+* Testing / Debugging
+* Aðstoða aðra meðlimi hópsins
 
 Loki Alexander Hopkins
 var að vinna í:
@@ -348,6 +371,11 @@ var að vinna í:
 
 Ríkharður Friðgeirsson
 var að vinna í:
+* Debugging
+* Recently Viewed
+* Heildar yfirferð
+* Aðstoða aðra meðlimi hópsins
+
 
 Loki Alexander Hopkins
 var að vinna í:
@@ -364,6 +392,10 @@ var að vinna í:
 
 Ríkharður Friðgeirsson
 var að vinna í:
+* Fínpússun, migration á database
+* Færa töflur úr Carts APP yfir í Users
+* Aðstoða aðra meðlimi hópsins
+* Debugging
 
 Loki Alexander Hopkins
 var að vinna í:
@@ -395,6 +427,7 @@ var að vinna í:
 
 Ríkharður Friðgeirsson
 var að vinna í:
+* Docstrings og Comments
 
 Loki Alexander Hopkins
 var að vinna í:
