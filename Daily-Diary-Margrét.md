@@ -56,19 +56,28 @@
 * Profile og edit profile
 
 **7.5.2020**
+* Eignaðist barn
 
 **8.5.2020**
+* Barneignarleyfi
 
 **9.5.2020**
+* Helgarfrí
 
 **10.5.2020**
+* Helgarfrí
 
 **11.5.2020**
+* Barneignarleyfi
 
 **12.5.2020**
+* Styling fínpússun
 
 **13.5.2020**
-
+* Lokayfirferð á kerfinu
+ 
 **14.5.2020**
+* Myndbandsupptaka
 
 **15.5.2020**
+* Allt búið
