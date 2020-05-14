@@ -396,6 +396,7 @@ var að vinna í:
 * Færa töflur úr Carts APP yfir í Users
 * Aðstoða aðra meðlimi hópsins
 * Debugging
+* Taka up video
 
 Loki Alexander Hopkins
 var að vinna í:
@@ -413,6 +414,7 @@ var að vinna í:
 
 Ríkharður Friðgeirsson
 var að vinna í:
+* Docstrings og Comments
 
 Loki Alexander Hopkins
 var að vinna í:
@@ -427,7 +429,6 @@ var að vinna í:
 
 Ríkharður Friðgeirsson
 var að vinna í:
-* Docstrings og Comments
 
 Loki Alexander Hopkins
 var að vinna í:
