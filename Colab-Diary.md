@@ -304,6 +304,7 @@ var að vinna í:
 
 Loki Alexander Hopkins
 var að vinna í:
+* Endurhönnun á register ferli
 
 Margrét Guðmundsdóttir
 var að vinna í:
@@ -340,6 +341,7 @@ var að vinna í:
 
 Loki Alexander Hopkins
 var að vinna í:
+* Frí
 
 Margrét Guðmundsdóttir
 var að vinna í:
@@ -407,6 +409,7 @@ var að vinna í:
 Loki Alexander Hopkins
 var að vinna í:
 * Klára order history á profile síðunni
+* Myndbandaupptaka
 
 Margrét Guðmundsdóttir
 var að vinna í:
@@ -425,6 +428,7 @@ var að vinna í:
 
 Loki Alexander Hopkins
 var að vinna í:
+* Docstrings og comments
 
 Margrét Guðmundsdóttir
 var að vinna í:
@@ -440,6 +444,7 @@ var að vinna í:
 
 Loki Alexander Hopkins
 var að vinna í:
+* Skila á verkefni
 
 Margrét Guðmundsdóttir
 var að vinna í:
