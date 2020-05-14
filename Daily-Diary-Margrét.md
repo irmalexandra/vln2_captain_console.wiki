@@ -71,10 +71,10 @@
 * Barneignarleyfi
 
 **12.5.2020**
-* Styling fínpússun
+* Létt styling fínpússun
 
 **13.5.2020**
-* Lokayfirferð á kerfinu
+* Létt yyfirferð á kerfinu
  
 **14.5.2020**
 * Myndbandsupptaka
