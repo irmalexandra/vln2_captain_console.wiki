@@ -74,7 +74,7 @@
 * Létt styling fínpússun
 
 **13.5.2020**
-* Létt yyfirferð á kerfinu
+* Létt yfirferð á kerfinu
  
 **14.5.2020**
 * Myndbandsupptaka
