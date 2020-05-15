@@ -444,7 +444,7 @@ var að vinna í:
 
 Loki Alexander Hopkins
 var að vinna í:
-* Skila á verkefni
+* Undirbúa verkefni til skila
 
 Margrét Guðmundsdóttir
 var að vinna í:
