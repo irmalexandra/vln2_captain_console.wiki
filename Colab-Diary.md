@@ -436,11 +436,14 @@ var að vinna í:
 
 Emil Örn Kristjánsson 
 var að vinna í:
+* Myndbandsupptaka
+* Myndbanda editing
 
 **15.5.2020**
 
 Ríkharður Friðgeirsson
 var að vinna í:
+* Villmeldingahöndlun
 
 Loki Alexander Hopkins
 var að vinna í:
@@ -451,3 +454,4 @@ var að vinna í:
 
 Emil Örn Kristjánsson 
 var að vinna í:
+* Lagfæra add to cart alert
