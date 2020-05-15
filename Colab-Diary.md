@@ -444,14 +444,18 @@ var að vinna í:
 Ríkharður Friðgeirsson
 var að vinna í:
 * Villmeldingahöndlun
+* Jafningjamat
 
 Loki Alexander Hopkins
 var að vinna í:
 * Undirbúa verkefni til skila
+* Jafningjamat
 
 Margrét Guðmundsdóttir
 var að vinna í:
+* Jafningjamat
 
 Emil Örn Kristjánsson 
 var að vinna í:
 * Lagfæra add to cart alert
+* Jafningjamat
